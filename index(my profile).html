@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>최윤미 | 포트폴리오</title>
+  <meta name="description" content="HTML, CSS, JavaScript로 처음부터 만든 최윤미의 포트폴리오">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="주 메뉴">
+      <a class="logo" href="#home">최윤미</a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#skills">기술</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#contact">연락</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="다크 모드로 전환"></button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>안녕하세요,<br>최윤미입니다.</h1>
+        <p class="hero-text">웹의 기본인 HTML, CSS, JavaScript를 처음부터 배우며 이 사이트를 직접 만들었습니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+          <a class="btn btn-secondary" href="#contact">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about">
+        <img src="images/profile.jpg" alt="선인장 벽화 앞에서 찍은 최윤미의 프로필 사진" width="200" height="200">
+        <div>
+          <h2>소개</h2>
+          <p>AI/SW를 배우고 있는 개발 입문자입니다. 이 페이지는 사용자의 행동이 상태를 바꾸고, 상태가 화면을 바꾸는 흐름을 몸으로 익히기 위해 만들었습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>기술</h2>
+        <ul class="skill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Git</li>
+          <li>GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>프로젝트</h2>
+        <div id="project-status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>연락</h2>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">보내기</button>
+          <p class="success" id="form-success" role="status" hidden>메시지가 전송되었습니다.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> 최윤미</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/your-github-id" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="icon-btn scroll-top" id="scroll-top" type="button" aria-label="맨 위로 이동">&uarr;</button>
+</body>
+</html>
