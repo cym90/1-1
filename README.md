@@ -3,7 +3,7 @@
 HTML, CSS, JavaScript만으로 처음부터 만든 반응형 포트폴리오 웹사이트입니다.
 React 같은 프레임워크로 넘어가기 전에 **이벤트 → 상태 변경 → 화면 업데이트** 흐름을 직접 구현해 보는 것이 목표였습니다.
 
-- **배포 URL**: https:/file:///E:/%EA%B2%BD%EB%82%A8CODYSSEY/1-1(%EC%A0%9C%EC%B6%9C%EC%9A%A9)/portfolio/portfolio/index.html
+- **배포 URL**:file:///E:/%EA%B2%BD%EB%82%A8CODYSSEY/1-1(%EC%A0%9C%EC%B6%9C%EC%9A%A9)/portfolio/portfolio/index(my%20profile).html#projects
 - **저장소**: https://github.com/[GitHub아이디]/[저장소명]
 
 ## 스크린샷
