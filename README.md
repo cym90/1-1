@@ -1,94 +1,118 @@
-# 최윤미 포트폴리오
+최윤미 | 포트폴리오
+HTML, CSS, JavaScript를 처음부터 배우며 직접 만든 포트폴리오 사이트입니다.
+모바일 / 태블릿 / 데스크톱 3가지 레이아웃으로 최적화되어 있습니다.
 
-HTML, CSS, JavaScript만으로 처음부터 만든 반응형 포트폴리오 웹사이트입니다.
-React 같은 프레임워크로 넘어가기 전에 **이벤트 → 상태 변경 → 화면 업데이트** 흐름을 직접 구현해 보는 것이 목표였습니다.
+이 저장소는 프레임워크 없이 순수 HTML + CSS + JavaScript만으로 만들었습니다.
+빌드 과정이 없어서, 파일을 열면 바로 실행됩니다.
+===스크린샷===
+<img width="1986" height="1259" alt="스크린샷_9-12-2026_114357_" src="https://github.com/user-attachments/assets/d61ade10-4b0d-414e-a631-ec85b3efbb1a" />
 
-- **배포 URL**:file:///C:/Users/5tion705929/Desktop/desktop.html
-- **저장소**: [https://github.com/cym90/1-1/blob/main/Portfolio-Desktop.html]
+🔗 바로 보기
+GitHub Pages로 배포하면 아래처럼 열립니다.
 
-## 스크린샷
+모바일: Portfolio-Mobile.html
+태블릿: Portfolio-Tablet.html
+데스크톱: Portfolio-Desktop.html
+예시 URL 형태:
 
-| 데스크톱
-<img width="1986" height="1259" alt="스크린샷_9-12-2026_114357_" src="https://github.com/user-attachments/assets/d31c70be-1a66-4a3c-893b-328d4f6a1d54" />
+https://<깃허브-아이디>.github.io/<저장소-이름>/Portfolio-Desktop.html
+https://<깃허브-아이디>.github.io/<저장소-이름>/Portfolio-Tablet.html
+https://<깃허브-아이디>.github.io/<저장소-이름>/Portfolio-Mobile.html
+<> 부분만 본인 아이디 / 저장소 이름으로 바꾸면 됩니다.
 
-|---|---|---|
-| ![데스크톱 화면]| 
+✨ 포함된 섹션
+섹션	내용
+Hero	인사말, 소개 문구, CTA 버튼 2개 (프로젝트 보기 / 연락하기)
+About	자기소개, 프로필 이미지
+Skills	기술 스택 목록 8개
+Projects	GitHub API 연동 카드
+Contact	문의 폼 (이름 / 이메일 / 메시지, 유효성 검사)
+Footer	저작권, GitHub / LinkedIn 링크
+부가 기능
+다크 모드 토글 (🌙 / ☀️)
+모바일 햄버거 메뉴
+맨 위로 이동 버튼
+문의 폼 유효성 검사 + 전송 성공 메시지
+📱 3가지 버전
+하나의 반응형 파일이 아니라, 기기별로 레이아웃을 따로 최적화한 3개 파일입니다.
 
-## 사용 기술
+버전	파일	기준 너비	레이아웃
+모바일	Portfolio-Mobile.html	360~480px	1열, 햄버거 메뉴, 버튼 전체 너비
+태블릿	Portfolio-Tablet.html	768~1024px	2열, 상단 메뉴 유지, 프로젝트 2열
+데스크톱	Portfolio-Desktop.html	1160px	3열, 프로젝트 3열, 연락 폼 2열 그리드
+왜 3개로 나눴나요?
+모바일은 한 손 조작 / 터치 영역 / 세로 스크롤에 최적화
+태블릿은 두 손 / 가로 여백 / 2열 카드에 최적화
+데스크톱은 넓은 화면 / 한눈에 보이는 정보량 / 3열 카드에 최적화
+🗂️ 폴더 구조
+.
+├── Portfolio-Mobile.html    # 모바일 버전
+├── Portfolio-Tablet.html    # 태블릿 버전
+├── Portfolio-Desktop.html   # 데스크톱 버전
+├── profile.jpg              # 프로필 사진 (선택, HTML에 Base64 내장됨)
+└── README.md
+현재 HTML 3개 파일에는 프로필 사진이 Base64로 내장되어 있어서,
+profile.jpg가 같은 폴더에 없어도 사진이 보입니다.
+사진을 바꾸고 싶으면 3개 파일의 <img> 부분을 교체하거나,
+profile.jpg를 같은 폴더에 두고 HTML의 이미지 경로를 profile.jpg로 바꾸면 됩니다.
 
-| 구분 | 내용 |
-|---|---|
-| HTML | 시맨틱 태그(`header`, `nav`, `main`, `section`, `article`, `footer`), 앵커 링크, `label`-`id` 연결, 의미 있는 `alt` |
-| CSS | CSS 변수, 다크 모드(`[data-theme="dark"]`), Flexbox(네비게이션), Grid(`auto-fit`/`minmax` 카드), 모바일 퍼스트 미디어 쿼리 |
-| JavaScript | `const`/`let`, 화살표 함수, 템플릿 리터럴, 구조분해 할당, `map`/`filter`/`forEach`, `fetch` + `async/await`, `try/catch`, Intersection Observer, `localStorage` |
-| 외부 리소스 | Google Fonts (IBM Plex Sans KR) |
-| 개발·배포 | VS Code + Live Server, GitHub Pages |
+🐙 Projects - GitHub API 연동
+Projects 섹션은 GitHub REST API로 실시간 저장소를 불러옵니다.
 
-외부 라이브러리와 프레임워크는 사용하지 않았습니다.
+GET https://api.github.com/users/{github-id}/repos?sort=updated&per_page=6
+페이지 상단의 GitHub ID 입력칸에 본인 아이디를 입력하고 불러오기를 누르면 내 저장소로 바뀝니다.
+API 호출이 실패하거나 저장소가 없으면, 데모 데이터 3개가 대신 표시됩니다.
+카드에는 저장소 이름, 설명, 언어, ⭐ 수, GitHub 링크가 표시됩니다.
+본인 아이디로 고정하고 싶다면
+3개 HTML 파일에서 아래 값을 바꾸면 됩니다.
 
-## 주요 기능
+<input id="gh-user" value="your-github-id">
+your-github-id → 본인 GitHub 아이디로 교체
 
-- **반응형 레이아웃**: 768px(태블릿), 1024px(데스크톱) 브레이크포인트
-- **햄버거 메뉴**: 모바일에서 `classList.toggle('active')`로 메뉴 열기/닫기
-- **부드러운 스크롤**: 메뉴 클릭 시 해당 섹션으로 이동
-- **스크롤 탑 버튼**과 **스크롤 시 네비게이션 배경 변경**
-- **스크롤 애니메이션**: Intersection Observer로 섹션이 보일 때 나타남
-- **다크 모드**: 토글 버튼, `localStorage` 저장으로 새로고침 후에도 유지, 저장값이 없으면 시스템 설정을 따름
-- **문의 폼 유효성 검사**: 필수값, 이메일 형식 검사, 필드 아래 에러 메시지, 성공 메시지
-- **GitHub API 연동**: 내 저장소를 카드로 표시, 로딩 / 성공 / 에러(다시 시도 버튼) / 빈 상태 처리
+<a href="https://github.com/your-github-id">GitHub</a>
+푸터 / 연락 채널의 링크도 같은 방식으로 교체합니다.
 
-## 상태 → 렌더링 흐름
+▶️ 실행 방법
+별도 설치가 필요 없습니다.
 
-| 기능 | 이벤트 | 상태 변경 | 화면 업데이트 |
-|---|---|---|---|
-| 다크 모드 | 토글 버튼 클릭 | `themeState.theme` 변경, `localStorage` 저장 | `data-theme` 속성이 바뀌어 CSS 변수 교체 |
-| GitHub 프로젝트 | 페이지 로드 / 다시 시도 클릭 | `projectState.status`가 `loading` → `success` / `empty` / `error` | `renderProjects()`가 상태에 맞는 UI 출력 |
-| 문의 폼 | 입력 / 포커스 이탈 / 제출 | 필드별 유효성 결과 | 에러 메시지 표시·숨김, 성공 메시지 |
+방법 1. 파일 직접 열기
+Portfolio-Desktop.html 더블 클릭
+브라우저에서 바로 열림
+방법 2. 로컬 서버로 열기 (권장, API 연동 확인용)
+# Python이 있는 경우
+python3 -m http.server 8000
+브라우저에서 열기:
 
-## 설정값
+http://localhost:8000/Portfolio-Desktop.html
+http://localhost:8000/Portfolio-Tablet.html
+http://localhost:8000/Portfolio-Mobile.html
+file://로 열어도 보이지만, GitHub API는 로컬 서버 / GitHub Pages에서 더 안정적으로 동작합니다.
 
-| 항목 | 값 | 위치 |
-|---|---|---|
-| 스크롤 탑 버튼 표시 기준 | 300px 이상 | `js/main.js`의 `SCROLL_TOP_THRESHOLD` |
-| 네비게이션 배경 변경 기준 | 60px 이상 | `js/main.js`의 `NAV_SCROLL_THRESHOLD` |
-| Intersection Observer threshold | 0.2 | `js/main.js`의 `REVEAL_THRESHOLD` |
+🚀 GitHub Pages 배포 방법
+GitHub에서 새 저장소 만들기 (예: portfolio)
+이 파일들을 업로드 / push 하기
+저장소 Settings → Pages 이동
+Source를 Deploy from a branch로 선택
+Branch를 main, 폴더를 / (root)로 선택 → Save
+1~2분 뒤 아래 주소로 접속
+https://<깃허브-아이디>.github.io/<저장소-이름>/Portfolio-Desktop.html
+✏️ 커스터마이징 가이드
+바꾸고 싶은 것	바꿀 위치
+이름, 인사말, 소개 문구	Hero / About 섹션 텍스트
+프로필 사진	3개 파일의 <img src="data:image/..."> 부분
+기술 스택	Skills 섹션 <ul class="skill-list">
+GitHub ID	Projects 입력칸 기본값 + Footer 링크
+이메일	Contact 섹션 mailto: 링크
+색상 / 폰트	각 파일 상단 <style>
+🛠️ 사용 기술
+HTML5 - 시맨틱 마크업
+CSS3 - Flex / Grid, 반응형 레이아웃, 다크 모드
+JavaScript - DOM 조작, 상태 관리, fetch() GitHub API 연동
+GitHub REST API - 저장소 목록 조회
+📝 라이선스 / 저작권
+© 2026 최윤미. All rights reserved.
 
-## 폴더 구조
+이 포트폴리오의 텍스트와 프로필 사진은 본인 소유입니다.
+코드를 참고해서 본인 포트폴리오를 만드는 것은 자유롭게 활용해도 됩니다.
 
-```
-├── index.html        메인 페이지
-├── css/
-│   └── style.css     스타일 (변수, 레이아웃, 반응형, 다크 모드)
-├── js/
-│   └── main.js       테마, 메뉴, 스크롤, GitHub API, 폼 검증
-└── images/           프로필 이미지, 스크린샷
-```
-
-## 실행 방법
-
-1. 저장소를 클론합니다.
-   ```bash
-   git clone https://github.com/[GitHub아이디]/[저장소명].git
-   ```
-2. VS Code로 폴더를 열고 Live Server로 `index.html`을 실행합니다.
-3. `js/main.js`의 `GITHUB_USERNAME`을 본인 GitHub 아이디로 바꾸면 Projects 섹션에 내 저장소가 표시됩니다.
-
-## 배포 방법 (GitHub Pages)
-
-1. 코드를 GitHub 저장소에 push합니다.
-2. 저장소의 **Settings → Pages**에서 Source를 `Deploy from a branch`로 선택합니다.
-3. 브랜치(`main`)와 폴더(`/ (root)`)를 선택하고 저장합니다.
-4. 몇 분 뒤 배포 URL로 접속해 모든 기능이 동작하는지 확인합니다.
-
-## 참고 사항
-
-- GitHub API는 인증 없이 **시간당 60회**까지 호출할 수 있습니다. 새로고침을 짧은 시간에 반복하면 403 응답이 오며, 이때 에러 상태 UI(다시 시도 버튼)가 표시됩니다.
-- 포크한 저장소는 `filter`로 제외하고 보여 줍니다.
-- 문의 폼은 유효성 검사와 성공 메시지까지만 구현한 데모이며, 실제 이메일은 전송되지 않습니다.
-- 최신 Chrome에서 동작을 확인했습니다.
-
-## 배운 점
-
-- [예: `fetch`는 403이나 404 응답에서도 예외를 던지지 않아서 `response.ok`를 직접 확인해야 한다는 점]
-- [예: 상태 값을 하나의 객체로 두고 `render` 함수에서 화면을 그리니, 기능이 늘어도 흐름이 단순했던 점]
-- [직접 겪은 어려움과 해결 과정을 적어 주세요]
+<img width="1986" height="1259" alt="스크린샷_9-12-2026_114357_" src="https://github.com/user-attachments/assets/e7928731-70c1-494d-89ae-924fef5dfc0c" />
