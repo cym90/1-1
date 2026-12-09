@@ -9,8 +9,10 @@ React 같은 프레임워크로 넘어가기 전에 **이벤트 → 상태 변�
 ## 스크린샷
 
 | 데스크톱
+<img width="1986" height="1259" alt="스크린샷_9-12-2026_114357_" src="https://github.com/user-attachments/assets/d31c70be-1a66-4a3c-893b-328d4f6a1d54" />
+
 |---|---|---|
-| ![데스크톱 화면]file:///E:/%EA%B2%BD%EB%82%A8CODYSSEY/1-1(%EC%A0%9C%EC%B6%9C%EC%9A%A9)/portfolio/portfolio/index(my%20profile).html#projects | 
+| ![데스크톱 화면]| 
 
 ## 사용 기술
 
