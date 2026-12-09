@@ -4,8 +4,6 @@ HTML, CSS, JavaScript를 처음부터 배우며 직접 만든 포트폴리오 �
 
 이 저장소는 프레임워크 없이 순수 HTML + CSS + JavaScript만으로 만들었습니다.
 빌드 과정이 없어서, 파일을 열면 바로 실행됩니다.
-===스크린샷===
-<img width="1986" height="1259" alt="스크린샷_9-12-2026_114357_" src="https://github.com/user-attachments/assets/d61ade10-4b0d-414e-a631-ec85b3efbb1a" />
 
 🔗 바로 보기
 GitHub Pages로 배포하면 아래처럼 열립니다.
