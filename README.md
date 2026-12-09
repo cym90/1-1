@@ -7,6 +7,8 @@ HTML, CSS, JavaScript, Python을 활용하여 웹사이트를 제작하고 다�
 
 개발 입문 과정에서 배운 내용을 실제 웹 프로젝트에 적용하고, 반응형 웹 디자인과 Python 프로그래밍을 경험하는 것을 목표로 합니다.
 
+file:///C:/Users/5tion705929/Desktop/mobile.html
+file:///C:/Users/5tion705929/Desktop/desktop.html
 ---
 
 ## 📌 1. 프로젝트 소개
