@@ -51,10 +51,6 @@ HTML, CSS, JavaScript, Python을 활용하여 웹사이트를 제작하고 다�
 ├── style.css
 ├── profile.jpg
 │
-├── ai_reasoning_calculator.html
-├── calculate.py
-├── calculate.json
-│
 └── README.md
 ```
 
