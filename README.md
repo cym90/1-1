@@ -69,9 +69,7 @@ HTML, CSS, JavaScript, Python을 활용하여 웹사이트를 제작하고 다�
 | main(my profile).js | JavaScript 기능 |
 | style.css | 웹페이지 디자인 |
 | profile.jpg | 프로필 이미지 |
-| ai_reasoning_calculator.html | AI 계산기 웹 화면 |
-| calculate.py | Python 계산 프로그램 |
-| calculate.json | 계산 관련 JSON 데이터 |
+
 
 ---
 
