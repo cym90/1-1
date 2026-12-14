@@ -77,7 +77,7 @@ HTML, CSS, JavaScript, Python을 활용하여 웹사이트를 제작하고 다�
 
 ## 🌐 4. 포트폴리오 주요 기능
 
-### ① profile
+### ① hero
 - 개인 인사말
 - 소개 문구
 - 주요 페이지 이동 버튼
